@@ -1,8 +1,8 @@
-# React Projects
+# DELTA REACT Mini-Project
 
-This repository contains small React projects built for learning and practicing modern frontend development concepts.
+This repository contains a small React project built for learning and practicing modern frontend development concepts.
 
-## Projects
+## Project
 
 ### Weather App
 
