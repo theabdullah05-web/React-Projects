@@ -1,4 +1,4 @@
-# DELTA REACT Mini-Project
+# REACT Mini-Project
 
 This repository contains a small React project built for learning and practicing modern frontend development concepts.
 
